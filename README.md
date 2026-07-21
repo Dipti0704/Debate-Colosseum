@@ -6,6 +6,8 @@ Debate Colosseum is a multi-agent AI platform for pressure-testing complex busin
 
 Founders, operators, and analysts get a transparent record of *how* a recommendation was reached and *where* the experts didn't agree — not just a final answer.
 
+**Live app:** [debate-colosseum.app](https://debate-colosseum.app/)
+
 ---
 
 ## Table of Contents

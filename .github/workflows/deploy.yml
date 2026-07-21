@@ -208,7 +208,7 @@ jobs:
               -o /dev/null \
               -s \
               -w "%{http_code}" \
-              https://debate-colosseum.neeldholiya.me/)
+              https://debate-colosseum.app/)
 
             if [ "$STATUS" = "200" ]; then
               echo "Frontend healthy"
@@ -232,7 +232,7 @@ jobs:
               -o /dev/null \
               -s \
               -w "%{http_code}" \
-              https://debate-colosseum.neeldholiya.me/docs)
+              https://debate-colosseum.app/docs)
 
             if [ "$STATUS" = "200" ]; then
               echo "Backend healthy"
